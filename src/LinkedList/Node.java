@@ -1,8 +1,10 @@
 package LinkedList;
 
 public class Node {
-    int data ;
+
+    int data;
     Node link;
+
     Node(int data){
         this.data = data;
         this.link = null;
