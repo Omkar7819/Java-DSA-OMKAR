@@ -26,18 +26,16 @@ public class BufferedWriterEx {
 
         */
         File f = new File("src/FileHandling","abc.txt");
-        FileWriter f2 = new FileWriter(f,true);
 
-        BufferedWriter bw = new BufferedWriter(f2);
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter(f,true))) {
 
-        // method 3
-        bw.write("world");
+            // method 3
+            bw.write("world");
 
-        bw.newLine();
+            bw.newLine();
 
-        bw.write("Vivek");
-
-        bw.close();
+            bw.write("Vivek");
+        }
 
         /*
             
