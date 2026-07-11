@@ -26,22 +26,19 @@ public class BufferedReaderEx {
 
         */
         File f = new File("src/FileHandling","abc.txt");
-        FileReader f2 = new FileReader(f);
 
-        BufferedReader br = new BufferedReader(f2);
+        try (BufferedReader br = new BufferedReader(new FileReader(f))) {
 
-        // method 3
-        // int c = bw.read();
+            // method 3
+            // int c = bw.read();
 
+            String line = br.readLine();
 
-        String line = br.readLine();
-
-        while(line != null){
-            System.out.println(line);
-            line = br.readLine();
+            while(line != null){
+                System.out.println(line);
+                line = br.readLine();
+            }
         }
-
-        br.close();
 
         /*
             

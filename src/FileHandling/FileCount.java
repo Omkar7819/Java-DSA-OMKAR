@@ -27,10 +27,12 @@ public class FileCount {
 
         File f = new File("src");
         String[] lists = f.list();
+        if (lists == null) {
+            throw new IOException("Unable to list contents of directory: " + f.getAbsolutePath());
+        }
         int fCount = 0;
         int DCount = 0;
 
-        f.isFile();
         for(String item : lists){
             File f1 = new File(item);
             if(f1.isFile()){
