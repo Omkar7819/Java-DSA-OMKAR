@@ -41,16 +41,6 @@ public class MergeTwoSortedLL {
         return result.link;
     }
 
-    public static void print(Node head){
-        Node temp = head;
-        while(temp != null){
-            System.out.print(temp.data + " -> ");
-            temp = temp.link;
-        }
-
-        System.out.println("null");
-    }
-    
     public static void main(String[] args) {
         LinkedList l1 = new LinkedList();
         l1.insert(3);
@@ -75,7 +65,7 @@ public class MergeTwoSortedLL {
 
         Node result = solution(l1.head, l2.head);
 
-        print(result);
+        Node.print(result);
 
     }
 }

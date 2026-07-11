@@ -17,16 +17,6 @@ public class ReverseLL {
         return prev;
     }
 
-    public static void print(Node head){
-        Node temp = head;
-        while(temp != null){
-            System.out.print(temp.data + " -> ");
-            temp = temp.link;
-        }
-
-        System.out.println("null");
-    }
-    
     public static void main(String[] args) {
         LinkedList list = new LinkedList();
         list.insert(3);
@@ -37,7 +27,7 @@ public class ReverseLL {
 
         Node result = solution(list.head);
 
-        print(result);
+        Node.print(result);
 
     }
 }

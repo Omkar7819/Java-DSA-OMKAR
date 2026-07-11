@@ -16,9 +16,7 @@ class reversearry {
 
 
         while (start < end) {
-        int temp = arr[start];
-        arr[start] = arr[end];
-        arr[end] = temp;
+        ArraysIO.swap(arr, start, end);
         start++;
         end--;
          

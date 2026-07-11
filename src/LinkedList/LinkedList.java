@@ -59,25 +59,7 @@ public class LinkedList {
     // TC: O(n)
     // 4. Print (Travrsal)
     public void print(){
-        Node curr = head;
-
-
-        while(curr != null){
-            System.out.print(curr.data + " -> ");
-            curr = curr.link;
-        }
-
-        System.out.println("null");
-    }
-
-    public static void print(Node head){
-        Node curr = head;
-        while(curr != null){
-            System.out.print(curr.data + " -> ");
-            curr = curr.link;
-        }
-
-        System.out.println("null");
+        Node.print(head);
     }
 
     // 5. Deletion
