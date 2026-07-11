@@ -65,23 +65,12 @@ public class ReverseSizeOfK {
         return head;
     }
 
-    public static void print(Node head){
-        Node curr = head;
-        while(curr != null){
-            System.out.print(curr.data + " -> ");
-            curr = curr.link;
-        }
-
-        System.out.println();
-    }
-    
-
     public static void main(String[] args) {
         LinkedList list = LinkedList.userInput();
 
         Node result = solution(list.head, 3);
 
-        print(result);
+        Node.print(result);
 
 
     }

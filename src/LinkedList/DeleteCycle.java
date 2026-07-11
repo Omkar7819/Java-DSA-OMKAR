@@ -30,18 +30,6 @@ public class DeleteCycle{
         return head;
     }
 
-    public static void print(Node head){
-        Node curr = head;
-
-        while(curr != null){
-            System.out.print(curr.data + " -> ");
-            
-            curr = curr.link;
-        }
-
-        System.out.println("null");
-    }
-
     public static void main(String[] args) {
         Node head = new Node(1);
         head.link = new Node(2);
@@ -53,13 +41,13 @@ public class DeleteCycle{
         head.link.link.link.link.link.link.link = new Node(8);
         head.link.link.link.link.link.link.link.link = head.link.link;
 
-        // print(head);
+        // Node.print(head);
 
         // LinkedList list = LinkedList.userInput();
 
         Node result = solution1(head);
 
-        // print(result);
+        // Node.print(result);
         
 
     }

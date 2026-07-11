@@ -24,6 +24,6 @@ public class MoveToFirst {
     public static void main(String[] args) {
         LinkedList list = LinkedList.userInput();
         Node result = solution(list.head);
-        LinkedList.print(result);
+        Node.print(result);
     }
 }
